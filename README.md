@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="IndexTTS 2026 logo" width="96"></p>
 <h1 align="center">IndexTTS 2026</h1>
 <p align="center">Open-source zero-shot text-to-speech from bilibili that clones a voice from one short clip, with emotion, speed and pronunciation control and a local Gradio WebUI</p>
+<p align="center"><b>IndexTTS 2026 2.5.0 — free download for Windows 10 and Windows 11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Bilibili--Model--Use--License-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -180,6 +181,14 @@ Both are captures of the official demo spaces run by the IndexTeam: the first sh
 Yes. The project publishes a vLLM recipe at recipes.vllm.ai/IndexTeam/IndexTTS-2.5, and the Python classes in indextts/infer_v2_5.py can be called from your own service. Remember that the license still applies to generated speech at any scale.
 
 </details>
+
+<details>
+<summary>Where can I download IndexTTS 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the IndexTTS 2026 2.5.0 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: indextts 2026 free download, indextts 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
